@@ -15,9 +15,9 @@
 | 7 | 亚里士多德《政治学》 | 已蒸馏 10 张 | `books/p007-zheng-zhi-xue/` |
 | 8 | 以赛亚·伯林《自由四论》 | 已蒸馏 10 张 | `books/p008-zi-you-si-lun/` |
 | 9 | 以赛亚·伯林《自由论》 | 已蒸馏 9 张 | `books/p009-zi-you-lun/` |
-| 10 | 修昔底德《伯罗奔尼撒战争史》 | 待蒸馏 | `books/p010-bo-luo-ben-ni-sa-zhan-zheng/` |
-| 11 | 列奥·施特劳斯《古今政治哲学》 | 待蒸馏 | `books/p011-gu-jin-zheng-zhi-zhe-xue/` |
-| 12 | 列奥·施特劳斯《政治哲学史》 | 待蒸馏 | `books/p012-zheng-zhi-zhe-xue-shi/` |
+| 10 | 修昔底德《伯罗奔尼撒战争史》 | 已蒸馏 11 张 | `books/p010-bo-luo-ben-ni-sa-zhan-zheng/` |
+| 11 | 列奥·施特劳斯《古今政治哲学》 | 已蒸馏 10 张 | `books/p011-gu-jin-zheng-zhi-zhe-xue/` |
+| 12 | 列奥·施特劳斯《政治哲学史》 | 已蒸馏 9 张 | `books/p012-zheng-zhi-zhe-xue-shi/` |
 | 13 | 列奥·施特劳斯《自然权利与历史》 | 待蒸馏 | `books/p013-zi-ran-quan-li-yu-li-shi/` |
 | 14 | 卡尔·冯·克劳塞维茨《战争论》 | 待蒸馏 | `books/p014-zhan-zheng-lun/` |
 | 15 | 卡尔·施密特《政治的概念》 | 待蒸馏 | `books/p015-zheng-zhi-de-gai-nian/` |
