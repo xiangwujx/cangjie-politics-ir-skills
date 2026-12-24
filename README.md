@@ -55,9 +55,9 @@
 | 47 | 罗宾·汉森《Futarchy机制推演版》 | 已蒸馏 10 张 | `books/p047-futarchy-ji-zhi-tui-yan-ban/` |
 | 48 | 肯尼思·华尔兹《国际政治理论》 | 已蒸馏 11 张 | `books/p048-guo-ji-zheng-zhi-li-lun/` |
 | 49 | 西达·斯考切波《国家与社会革命》 | 已蒸馏 10 张 | `books/p049-guo-jia-yu-she-hui-ge-ming/` |
-| 50 | 让-雅克·卢梭《社会契约论》 | 待蒸馏 | `books/p050-she-hui-qi-yue-lun/` |
-| 51 | 让-雅克·卢梭《论人类不平等的起源和基础》 | 待蒸馏 | `books/p051-lun-ren-lei-bu-ping-deng-de/` |
-| 52 | 迈克尔·奥克肖特《政治中的理性主义》 | 待蒸馏 | `books/p052-zheng-zhi-zhong-de-li-xing/` |
+| 50 | 让-雅克·卢梭《社会契约论》 | 已蒸馏 10 张 | `books/p050-she-hui-qi-yue-lun/` |
+| 51 | 让-雅克·卢梭《论人类不平等的起源和基础》 | 已蒸馏 10 张 | `books/p051-lun-ren-lei-bu-ping-deng-de/` |
+| 52 | 迈克尔·奥克肖特《政治中的理性主义》 | 已蒸馏 10 张 | `books/p052-zheng-zhi-zhong-de-li-xing/` |
 | 53 | 钱穆《历代政治得失》 | 待蒸馏 | `books/p053-li-dai-zheng-zhi-de-shi/` |
 | 54 | 阿列克西·德·托克维尔《旧制度与大革命》 | 待蒸馏 | `books/p054-jiu-zhi-du-yu-da-ge-ming/` |
 | 55 | 阿列克西·德·托克维尔《论美国的民主》 | 待蒸馏 | `books/p055-lun-mei-guo-de-min-zhu/` |
