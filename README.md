@@ -9,9 +9,9 @@
 | 1 | 中江兆民《三醉人经纶问答》 | 已蒸馏 8 张 | `books/p001-san-zui-ren-jing-lun-wen-da/` |
 | 2 | 丸山真男《日本政治思想史研究》 | 已蒸馏 8 张 | `books/p002-ri-ben-zheng-zhi-si-xiang/` |
 | 3 | 乔万尼·萨托利《民主新论》 | 已蒸馏 10 张 | `books/p003-min-zhu-xin-lun/` |
-| 4 | 乔治·奥威尔《一九八四》 | 待蒸馏 | `books/p004-yi-jiu-ba-si/` |
-| 5 | 乔纳森·沃尔夫《政治哲学导论》 | 待蒸馏 | `books/p005-zheng-zhi-zhe-xue-dao-lun/` |
-| 6 | 亚历山大·温特《国际政治的社会理论》 | 待蒸馏 | `books/p006-guo-ji-zheng-zhi-de-she-hui/` |
+| 4 | 乔治·奥威尔《一九八四》 | 已蒸馏 9 张 | `books/p004-yi-jiu-ba-si/` |
+| 5 | 乔纳森·沃尔夫《政治哲学导论》 | 已蒸馏 10 张 | `books/p005-zheng-zhi-zhe-xue-dao-lun/` |
+| 6 | 亚历山大·温特《国际政治的社会理论》 | 已蒸馏 11 张 | `books/p006-guo-ji-zheng-zhi-de-she-hui/` |
 | 7 | 亚里士多德《政治学》 | 待蒸馏 | `books/p007-zheng-zhi-xue/` |
 | 8 | 以赛亚·伯林《自由四论》 | 待蒸馏 | `books/p008-zi-you-si-lun/` |
 | 9 | 以赛亚·伯林《自由论》 | 待蒸馏 | `books/p009-zi-you-lun/` |
