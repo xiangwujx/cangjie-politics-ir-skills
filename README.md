@@ -37,8 +37,8 @@
 | 29 | 李普塞特《政治人》 | 已蒸馏 11 张 | `books/p029-zheng-zhi-ren/` |
 | 30 | 汉娜·阿伦特《人的境况》 | 已蒸馏 10 张 | `books/p030-ren-de-jing-kuang/` |
 | 31 | 汉娜·阿伦特《极权主义起源》 | 待蒸馏 | `books/p031-ji-quan-zhu-yi-qi-yuan/` |
-| 32 | 汉密尔顿等《联邦党人文集》 | 待蒸馏 | `books/p032-lian-bang-dang-ren-wen-ji/` |
-| 33 | 汉斯·摩根索《国家间政治》 | 待蒸馏 | `books/p033-guo-jia-jian-zheng-zhi/` |
+| 32 | 汉密尔顿等《联邦党人文集》 | 已蒸馏 10 张 | `books/p032-lian-bang-dang-ren-wen-ji/` |
+| 33 | 汉斯·摩根索《国家间政治》 | 已蒸馏 10 张 | `books/p033-guo-jia-jian-zheng-zhi/` |
 | 34 | 爱德华·霍列特·卡尔《二十年危机》 | 待蒸馏 | `books/p034-er-shi-nian-wei-ji/` |
 | 35 | 福泽谕吉《文明论概略》 | 待蒸馏 | `books/p035-wen-ming-lun-gai-lve/` |
 | 36 | 约翰·斯图亚特·穆勒《论自由》 | 待蒸馏 | `books/p036-lun-zi-you/` |
