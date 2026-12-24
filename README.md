@@ -43,8 +43,8 @@
 | 35 | 福泽谕吉《文明论概略》 | 已蒸馏 10 张 | `books/p035-wen-ming-lun-gai-lve/` |
 | 36 | 约翰·斯图亚特·穆勒《论自由》 | 已蒸馏 10 张 | `books/p036-lun-zi-you/` |
 | 37 | 约翰·洛克《政府论》 | 待蒸馏 | `books/p037-zheng-fu-lun/` |
-| 38 | 约翰·米尔斯海默《大国政治的悲剧》 | 待蒸馏 | `books/p038-da-guo-zheng-zhi-de-bei-ju/` |
-| 39 | 约翰·罗尔斯《正义论》 | 待蒸馏 | `books/p039-zheng-yi-lun/` |
+| 38 | 约翰·米尔斯海默《大国政治的悲剧》 | 已蒸馏 11 张 | `books/p038-da-guo-zheng-zhi-de-bei-ju/` |
+| 39 | 约翰·罗尔斯《正义论》 | 已蒸馏 10 张 | `books/p039-zheng-yi-lun/` |
 | 40 | 罗伯特·基欧汉《霸权之后》 | 待蒸馏 | `books/p040-ba-quan-zhi-hou/` |
 | 41 | 罗伯特·帕特南《使民主运转起来》 | 待蒸馏 | `books/p041-shi-min-zhu-yun-zhuan-qi-lai/` |
 | 42 | 罗伯特·诺齐克《无政府、国家与乌托邦》 | 待蒸馏 | `books/p042-wu-zheng-fu-guo-jia-yu-wu/` |
