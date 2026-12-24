@@ -58,8 +58,8 @@
 | 50 | 让-雅克·卢梭《社会契约论》 | 已蒸馏 10 张 | `books/p050-she-hui-qi-yue-lun/` |
 | 51 | 让-雅克·卢梭《论人类不平等的起源和基础》 | 已蒸馏 10 张 | `books/p051-lun-ren-lei-bu-ping-deng-de/` |
 | 52 | 迈克尔·奥克肖特《政治中的理性主义》 | 已蒸馏 10 张 | `books/p052-zheng-zhi-zhong-de-li-xing/` |
-| 53 | 钱穆《历代政治得失》 | 待蒸馏 | `books/p053-li-dai-zheng-zhi-de-shi/` |
-| 54 | 阿列克西·德·托克维尔《旧制度与大革命》 | 待蒸馏 | `books/p054-jiu-zhi-du-yu-da-ge-ming/` |
+| 53 | 钱穆《历代政治得失》 | 已蒸馏 9 张 | `books/p053-li-dai-zheng-zhi-de-shi/` |
+| 54 | 阿列克西·德·托克维尔《旧制度与大革命》 | 已蒸馏 10 张 | `books/p054-jiu-zhi-du-yu-da-ge-ming/` |
 | 55 | 阿列克西·德·托克维尔《论美国的民主》 | 待蒸馏 | `books/p055-lun-mei-guo-de-min-zhu/` |
 | 56 | 马克斯·韦伯《以政治为业》 | 待蒸馏 | `books/p056-yi-zheng-zhi-wei-ye/` |
 
