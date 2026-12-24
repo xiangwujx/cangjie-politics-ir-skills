@@ -1,0 +1,450 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-san-zui-ren-jing-lun-wen-da",
+  "label": "中江兆民《三醉人经纶问答》",
+  "author": "中江兆民",
+  "title": "三醉人经纶问答",
+  "src": "中江兆民《三醉人经纶问答》SY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-ri-ben-zheng-zhi-si-xiang",
+  "label": "丸山真男《日本政治思想史研究》",
+  "author": "丸山真男",
+  "title": "日本政治思想史研究",
+  "src": "丸山真男《日本政治思想史研究》SY.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-min-zhu-xin-lun",
+  "label": "乔万尼·萨托利《民主新论》",
+  "author": "乔万尼·萨托利",
+  "title": "民主新论",
+  "src": "乔万尼·萨托利《民主新论》LY.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-yi-jiu-ba-si",
+  "label": "乔治·奥威尔《一九八四》",
+  "author": "乔治·奥威尔",
+  "title": "一九八四",
+  "src": "乔治·奥威尔《一九八四》WY.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-zheng-zhi-zhe-xue-dao-lun",
+  "label": "乔纳森·沃尔夫《政治哲学导论》",
+  "author": "乔纳森·沃尔夫",
+  "title": "政治哲学导论",
+  "src": "乔纳森·沃尔夫《政治哲学导论》.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-guo-ji-zheng-zhi-de-she-hui",
+  "label": "亚历山大·温特《国际政治的社会理论》",
+  "author": "亚历山大·温特",
+  "title": "国际政治的社会理论",
+  "src": "亚历山大·温特《国际政治的社会理论》LY.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-zheng-zhi-xue",
+  "label": "亚里士多德《政治学》",
+  "author": "亚里士多德",
+  "title": "政治学",
+  "src": "亚里士多德《政治学》Y.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-zi-you-si-lun",
+  "label": "以赛亚·伯林《自由四论》",
+  "author": "以赛亚·伯林",
+  "title": "自由四论",
+  "src": "以赛亚·伯林《自由四论》LY.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-zi-you-lun",
+  "label": "以赛亚·伯林《自由论》",
+  "author": "以赛亚·伯林",
+  "title": "自由论",
+  "src": "以赛亚·伯林《自由论》LY.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-bo-luo-ben-ni-sa-zhan-zheng",
+  "label": "修昔底德《伯罗奔尼撒战争史》",
+  "author": "修昔底德",
+  "title": "伯罗奔尼撒战争史",
+  "src": "修昔底德《伯罗奔尼撒战争史》LY.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-gu-jin-zheng-zhi-zhe-xue",
+  "label": "列奥·施特劳斯《古今政治哲学》",
+  "author": "列奥·施特劳斯",
+  "title": "古今政治哲学",
+  "src": "列奥·施特劳斯《古今政治哲学》.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-zheng-zhi-zhe-xue-shi",
+  "label": "列奥·施特劳斯《政治哲学史》",
+  "author": "列奥·施特劳斯",
+  "title": "政治哲学史",
+  "src": "列奥·施特劳斯《政治哲学史》LY.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-zi-ran-quan-li-yu-li-shi",
+  "label": "列奥·施特劳斯《自然权利与历史》",
+  "author": "列奥·施特劳斯",
+  "title": "自然权利与历史",
+  "src": "列奥·施特劳斯《自然权利与历史》LY.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-zhan-zheng-lun",
+  "label": "卡尔·冯·克劳塞维茨《战争论》",
+  "author": "卡尔·冯·克劳塞维茨",
+  "title": "战争论",
+  "src": "卡尔·冯·克劳塞维茨《战争论》.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-zheng-zhi-de-gai-nian",
+  "label": "卡尔·施密特《政治的概念》",
+  "author": "卡尔·施密特",
+  "title": "政治的概念",
+  "src": "卡尔·施密特《政治的概念》LY.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-gong-chan-dang-xuan-yan",
+  "label": "卡尔·马克思《共产党宣言》",
+  "author": "卡尔·马克思",
+  "title": "共产党宣言",
+  "src": "卡尔·马克思《共产党宣言》LY.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-fa-guo-ge-ming-lun",
+  "label": "埃德蒙·伯克《法国革命论》",
+  "author": "埃德蒙·伯克",
+  "title": "法国革命论",
+  "src": "埃德蒙·伯克《法国革命论》LY.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-bian-hua-she-hui-zhong-de",
+  "label": "塞缪尔·亨廷顿《变化社会中的政治秩序》",
+  "author": "塞缪尔·亨廷顿",
+  "title": "变化社会中的政治秩序",
+  "src": "塞缪尔·亨廷顿《变化社会中的政治秩序》LY.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-wen-ming-de-chong-tu",
+  "label": "塞缪尔·亨廷顿《文明的冲突》",
+  "author": "塞缪尔·亨廷顿",
+  "title": "文明的冲突",
+  "src": "塞缪尔·亨廷顿《文明的冲突》LY.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-lun-guo-jia-de-zuo-yong",
+  "label": "威廉·冯·洪堡《论国家的作用》",
+  "author": "威廉·冯·洪堡",
+  "title": "论国家的作用",
+  "src": "威廉·冯·洪堡《论国家的作用》Y.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-sun-zi-bing-fa",
+  "label": "孙武《孙子兵法》",
+  "author": "孙武",
+  "title": "孙子兵法",
+  "src": "孙武《孙子兵法》.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-jun-zhu-lun",
+  "label": "尼科洛·马基雅维利《君主论》",
+  "author": "尼科洛·马基雅维利",
+  "title": "君主论",
+  "src": "尼科洛·马基雅维利《君主论》LY.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-zhan-lve-lun-jian-jie-lu",
+  "label": "巴兹尔·利德尔·哈特《战略论：间接路线》",
+  "author": "巴兹尔·利德尔·哈特",
+  "title": "战略论：间接路线",
+  "src": "巴兹尔·利德尔·哈特《战略论：间接路线》.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-zheng-zhi-zhi-xu-yu-zheng",
+  "label": "弗朗西斯·福山《政治秩序与政治衰败》",
+  "author": "弗朗西斯·福山",
+  "title": "政治秩序与政治衰败",
+  "src": "弗朗西斯·福山《政治秩序与政治衰败》.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-zheng-zhi-zhi-xu-de-qi-yuan",
+  "label": "弗朗西斯·福山《政治秩序的起源》",
+  "author": "弗朗西斯·福山",
+  "title": "政治秩序的起源",
+  "src": "弗朗西斯·福山《政治秩序的起源》.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-wu-tuo-bang",
+  "label": "托马斯·莫尔《乌托邦》",
+  "author": "托马斯·莫尔",
+  "title": "乌托邦",
+  "src": "托马斯·莫尔《乌托邦》SY.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-li-wei-tan",
+  "label": "托马斯·霍布斯《利维坦》",
+  "author": "托马斯·霍布斯",
+  "title": "利维坦",
+  "src": "托马斯·霍布斯《利维坦》Y.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-xiang-xiang-de-gong-tong-ti",
+  "label": "本尼迪克特·安德森《想象的共同体》",
+  "author": "本尼迪克特·安德森",
+  "title": "想象的共同体",
+  "src": "本尼迪克特·安德森《想象的共同体》LY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-zheng-zhi-ren",
+  "label": "李普塞特《政治人》",
+  "author": "李普塞特",
+  "title": "政治人",
+  "src": "李普塞特《政治人》LY.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-ren-de-jing-kuang",
+  "label": "汉娜·阿伦特《人的境况》",
+  "author": "汉娜·阿伦特",
+  "title": "人的境况",
+  "src": "汉娜·阿伦特《人的境况》LY.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-ji-quan-zhu-yi-qi-yuan",
+  "label": "汉娜·阿伦特《极权主义起源》",
+  "author": "汉娜·阿伦特",
+  "title": "极权主义起源",
+  "src": "汉娜·阿伦特《极权主义起源》.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-lian-bang-dang-ren-wen-ji",
+  "label": "汉密尔顿等《联邦党人文集》",
+  "author": "汉密尔顿等",
+  "title": "联邦党人文集",
+  "src": "汉密尔顿等《联邦党人文集》Y.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-guo-jia-jian-zheng-zhi",
+  "label": "汉斯·摩根索《国家间政治》",
+  "author": "汉斯·摩根索",
+  "title": "国家间政治",
+  "src": "汉斯·摩根索《国家间政治》.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-er-shi-nian-wei-ji",
+  "label": "爱德华·霍列特·卡尔《二十年危机》",
+  "author": "爱德华·霍列特·卡尔",
+  "title": "二十年危机",
+  "src": "爱德华·霍列特·卡尔《二十年危机》LY.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-wen-ming-lun-gai-lve",
+  "label": "福泽谕吉《文明论概略》",
+  "author": "福泽谕吉",
+  "title": "文明论概略",
+  "src": "福泽谕吉《文明论概略》SY.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-lun-zi-you",
+  "label": "约翰·斯图亚特·穆勒《论自由》",
+  "author": "约翰·斯图亚特·穆勒",
+  "title": "论自由",
+  "src": "约翰·斯图亚特·穆勒《论自由》.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-zheng-fu-lun",
+  "label": "约翰·洛克《政府论》",
+  "author": "约翰·洛克",
+  "title": "政府论",
+  "src": "约翰·洛克《政府论》LY.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-da-guo-zheng-zhi-de-bei-ju",
+  "label": "约翰·米尔斯海默《大国政治的悲剧》",
+  "author": "约翰·米尔斯海默",
+  "title": "大国政治的悲剧",
+  "src": "约翰·米尔斯海默《大国政治的悲剧》LY.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-zheng-yi-lun",
+  "label": "约翰·罗尔斯《正义论》",
+  "author": "约翰·罗尔斯",
+  "title": "正义论",
+  "src": "约翰·罗尔斯《正义论》LY.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-ba-quan-zhi-hou",
+  "label": "罗伯特·基欧汉《霸权之后》",
+  "author": "罗伯特·基欧汉",
+  "title": "霸权之后",
+  "src": "罗伯特·基欧汉《霸权之后》LY.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-shi-min-zhu-yun-zhuan-qi-lai",
+  "label": "罗伯特·帕特南《使民主运转起来》",
+  "author": "罗伯特·帕特南",
+  "title": "使民主运转起来",
+  "src": "罗伯特·帕特南《使民主运转起来》.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-wu-zheng-fu-guo-jia-yu-wu",
+  "label": "罗伯特·诺齐克《无政府、国家与乌托邦》",
+  "author": "罗伯特·诺齐克",
+  "title": "无政府、国家与乌托邦",
+  "src": "罗伯特·诺齐克《无政府、国家与乌托邦》LY.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-min-zhu-ji-qi-pi-ping-zhe",
+  "label": "罗伯特·达尔《民主及其批评者》",
+  "author": "罗伯特·达尔",
+  "title": "民主及其批评者",
+  "src": "罗伯特·达尔《民主及其批评者》.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-lun-min-zhu",
+  "label": "罗伯特·达尔《论民主》",
+  "author": "罗伯特·达尔",
+  "title": "论民主",
+  "src": "罗伯特·达尔《论民主》.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-futarchy",
+  "label": "罗宾·汉森《Futarchy》",
+  "author": "罗宾·汉森",
+  "title": "Futarchy",
+  "src": "罗宾·汉森《Futarchy》.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-futarchy-ji-ceng-shi-pei-ban",
+  "label": "罗宾·汉森《Futarchy基层适配版》",
+  "author": "罗宾·汉森",
+  "title": "Futarchy基层适配版",
+  "src": "罗宾·汉森《Futarchy基层适配版》.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-futarchy-ji-zhi-tui-yan-ban",
+  "label": "罗宾·汉森《Futarchy机制推演版》",
+  "author": "罗宾·汉森",
+  "title": "Futarchy机制推演版",
+  "src": "罗宾·汉森《Futarchy机制推演版》.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-guo-ji-zheng-zhi-li-lun",
+  "label": "肯尼思·华尔兹《国际政治理论》",
+  "author": "肯尼思·华尔兹",
+  "title": "国际政治理论",
+  "src": "肯尼思·华尔兹《国际政治理论》.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-guo-jia-yu-she-hui-ge-ming",
+  "label": "西达·斯考切波《国家与社会革命》",
+  "author": "西达·斯考切波",
+  "title": "国家与社会革命",
+  "src": "西达·斯考切波《国家与社会革命》.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-she-hui-qi-yue-lun",
+  "label": "让-雅克·卢梭《社会契约论》",
+  "author": "让-雅克·卢梭",
+  "title": "社会契约论",
+  "src": "让-雅克·卢梭《社会契约论》Y.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-lun-ren-lei-bu-ping-deng-de",
+  "label": "让-雅克·卢梭《论人类不平等的起源和基础》",
+  "author": "让-雅克·卢梭",
+  "title": "论人类不平等的起源和基础",
+  "src": "让-雅克·卢梭《论人类不平等的起源和基础》Y.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-zheng-zhi-zhong-de-li-xing",
+  "label": "迈克尔·奥克肖特《政治中的理性主义》",
+  "author": "迈克尔·奥克肖特",
+  "title": "政治中的理性主义",
+  "src": "迈克尔·奥克肖特《政治中的理性主义》SY.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-li-dai-zheng-zhi-de-shi",
+  "label": "钱穆《历代政治得失》",
+  "author": "钱穆",
+  "title": "历代政治得失",
+  "src": "钱穆《历代政治得失》.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-jiu-zhi-du-yu-da-ge-ming",
+  "label": "阿列克西·德·托克维尔《旧制度与大革命》",
+  "author": "阿列克西·德·托克维尔",
+  "title": "旧制度与大革命",
+  "src": "阿列克西·德·托克维尔《旧制度与大革命》SY.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-lun-mei-guo-de-min-zhu",
+  "label": "阿列克西·德·托克维尔《论美国的民主》",
+  "author": "阿列克西·德·托克维尔",
+  "title": "论美国的民主",
+  "src": "阿列克西·德·托克维尔《论美国的民主》@.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-yi-zheng-zhi-wei-ye",
+  "label": "马克斯·韦伯《以政治为业》",
+  "author": "马克斯·韦伯",
+  "title": "以政治为业",
+  "src": "马克斯·韦伯《以政治为业》SY.md"
+ }
+]
