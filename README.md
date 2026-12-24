@@ -33,9 +33,9 @@
 | 25 | 弗朗西斯·福山《政治秩序的起源》 | 已蒸馏 10 张 | `books/p025-zheng-zhi-zhi-xu-de-qi-yuan/` |
 | 26 | 托马斯·莫尔《乌托邦》 | 已蒸馏 9 张 | `books/p026-wu-tuo-bang/` |
 | 27 | 托马斯·霍布斯《利维坦》 | 已蒸馏 9 张 | `books/p027-li-wei-tan/` |
-| 28 | 本尼迪克特·安德森《想象的共同体》 | 待蒸馏 | `books/p028-xiang-xiang-de-gong-tong-ti/` |
-| 29 | 李普塞特《政治人》 | 待蒸馏 | `books/p029-zheng-zhi-ren/` |
-| 30 | 汉娜·阿伦特《人的境况》 | 待蒸馏 | `books/p030-ren-de-jing-kuang/` |
+| 28 | 本尼迪克特·安德森《想象的共同体》 | 已蒸馏 8 张 | `books/p028-xiang-xiang-de-gong-tong-ti/` |
+| 29 | 李普塞特《政治人》 | 已蒸馏 11 张 | `books/p029-zheng-zhi-ren/` |
+| 30 | 汉娜·阿伦特《人的境况》 | 已蒸馏 10 张 | `books/p030-ren-de-jing-kuang/` |
 | 31 | 汉娜·阿伦特《极权主义起源》 | 待蒸馏 | `books/p031-ji-quan-zhu-yi-qi-yuan/` |
 | 32 | 汉密尔顿等《联邦党人文集》 | 待蒸馏 | `books/p032-lian-bang-dang-ren-wen-ji/` |
 | 33 | 汉斯·摩根索《国家间政治》 | 待蒸馏 | `books/p033-guo-jia-jian-zheng-zhi/` |
