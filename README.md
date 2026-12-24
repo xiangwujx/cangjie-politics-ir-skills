@@ -36,7 +36,7 @@
 | 28 | 本尼迪克特·安德森《想象的共同体》 | 已蒸馏 8 张 | `books/p028-xiang-xiang-de-gong-tong-ti/` |
 | 29 | 李普塞特《政治人》 | 已蒸馏 11 张 | `books/p029-zheng-zhi-ren/` |
 | 30 | 汉娜·阿伦特《人的境况》 | 已蒸馏 10 张 | `books/p030-ren-de-jing-kuang/` |
-| 31 | 汉娜·阿伦特《极权主义起源》 | 待蒸馏 | `books/p031-ji-quan-zhu-yi-qi-yuan/` |
+| 31 | 汉娜·阿伦特《极权主义起源》 | 已蒸馏 10 张 | `books/p031-ji-quan-zhu-yi-qi-yuan/` |
 | 32 | 汉密尔顿等《联邦党人文集》 | 已蒸馏 10 张 | `books/p032-lian-bang-dang-ren-wen-ji/` |
 | 33 | 汉斯·摩根索《国家间政治》 | 已蒸馏 10 张 | `books/p033-guo-jia-jian-zheng-zhi/` |
 | 34 | 爱德华·霍列特·卡尔《二十年危机》 | 已蒸馏 11 张 | `books/p034-er-shi-nian-wei-ji/` |
@@ -60,8 +60,8 @@
 | 52 | 迈克尔·奥克肖特《政治中的理性主义》 | 已蒸馏 10 张 | `books/p052-zheng-zhi-zhong-de-li-xing/` |
 | 53 | 钱穆《历代政治得失》 | 已蒸馏 9 张 | `books/p053-li-dai-zheng-zhi-de-shi/` |
 | 54 | 阿列克西·德·托克维尔《旧制度与大革命》 | 已蒸馏 10 张 | `books/p054-jiu-zhi-du-yu-da-ge-ming/` |
-| 55 | 阿列克西·德·托克维尔《论美国的民主》 | 待蒸馏 | `books/p055-lun-mei-guo-de-min-zhu/` |
-| 56 | 马克斯·韦伯《以政治为业》 | 待蒸馏 | `books/p056-yi-zheng-zhi-wei-ye/` |
+| 55 | 阿列克西·德·托克维尔《论美国的民主》 | 已蒸馏 10 张 | `books/p055-lun-mei-guo-de-min-zhu/` |
+| 56 | 马克斯·韦伯《以政治为业》 | 已蒸馏 9 张 | `books/p056-yi-zheng-zhi-wei-ye/` |
 
 共 56 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\政治学与国际关系\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
