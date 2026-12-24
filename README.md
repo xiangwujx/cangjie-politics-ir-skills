@@ -27,9 +27,9 @@
 | 19 | 塞缪尔·亨廷顿《文明的冲突》 | 已蒸馏 9 张 | `books/p019-wen-ming-de-chong-tu/` |
 | 20 | 威廉·冯·洪堡《论国家的作用》 | 已蒸馏 9 张 | `books/p020-lun-guo-jia-de-zuo-yong/` |
 | 21 | 孙武《孙子兵法》 | 已蒸馏 10 张 | `books/p021-sun-zi-bing-fa/` |
-| 22 | 尼科洛·马基雅维利《君主论》 | 待蒸馏 | `books/p022-jun-zhu-lun/` |
-| 23 | 巴兹尔·利德尔·哈特《战略论：间接路线》 | 待蒸馏 | `books/p023-zhan-lve-lun-jian-jie-lu/` |
-| 24 | 弗朗西斯·福山《政治秩序与政治衰败》 | 待蒸馏 | `books/p024-zheng-zhi-zhi-xu-yu-zheng/` |
+| 22 | 尼科洛·马基雅维利《君主论》 | 已蒸馏 10 张 | `books/p022-jun-zhu-lun/` |
+| 23 | 巴兹尔·利德尔·哈特《战略论：间接路线》 | 已蒸馏 8 张 | `books/p023-zhan-lve-lun-jian-jie-lu/` |
+| 24 | 弗朗西斯·福山《政治秩序与政治衰败》 | 已蒸馏 9 张 | `books/p024-zheng-zhi-zhi-xu-yu-zheng/` |
 | 25 | 弗朗西斯·福山《政治秩序的起源》 | 待蒸馏 | `books/p025-zheng-zhi-zhi-xu-de-qi-yuan/` |
 | 26 | 托马斯·莫尔《乌托邦》 | 待蒸馏 | `books/p026-wu-tuo-bang/` |
 | 27 | 托马斯·霍布斯《利维坦》 | 待蒸馏 | `books/p027-li-wei-tan/` |
