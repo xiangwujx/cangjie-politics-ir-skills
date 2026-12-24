@@ -12,9 +12,9 @@
 | 4 | 乔治·奥威尔《一九八四》 | 已蒸馏 9 张 | `books/p004-yi-jiu-ba-si/` |
 | 5 | 乔纳森·沃尔夫《政治哲学导论》 | 已蒸馏 10 张 | `books/p005-zheng-zhi-zhe-xue-dao-lun/` |
 | 6 | 亚历山大·温特《国际政治的社会理论》 | 已蒸馏 11 张 | `books/p006-guo-ji-zheng-zhi-de-she-hui/` |
-| 7 | 亚里士多德《政治学》 | 待蒸馏 | `books/p007-zheng-zhi-xue/` |
-| 8 | 以赛亚·伯林《自由四论》 | 待蒸馏 | `books/p008-zi-you-si-lun/` |
-| 9 | 以赛亚·伯林《自由论》 | 待蒸馏 | `books/p009-zi-you-lun/` |
+| 7 | 亚里士多德《政治学》 | 已蒸馏 10 张 | `books/p007-zheng-zhi-xue/` |
+| 8 | 以赛亚·伯林《自由四论》 | 已蒸馏 10 张 | `books/p008-zi-you-si-lun/` |
+| 9 | 以赛亚·伯林《自由论》 | 已蒸馏 9 张 | `books/p009-zi-you-lun/` |
 | 10 | 修昔底德《伯罗奔尼撒战争史》 | 待蒸馏 | `books/p010-bo-luo-ben-ni-sa-zhan-zheng/` |
 | 11 | 列奥·施特劳斯《古今政治哲学》 | 待蒸馏 | `books/p011-gu-jin-zheng-zhi-zhe-xue/` |
 | 12 | 列奥·施特劳斯《政治哲学史》 | 待蒸馏 | `books/p012-zheng-zhi-zhe-xue-shi/` |
