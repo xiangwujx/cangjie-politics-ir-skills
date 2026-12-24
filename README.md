@@ -18,9 +18,9 @@
 | 10 | 修昔底德《伯罗奔尼撒战争史》 | 已蒸馏 11 张 | `books/p010-bo-luo-ben-ni-sa-zhan-zheng/` |
 | 11 | 列奥·施特劳斯《古今政治哲学》 | 已蒸馏 10 张 | `books/p011-gu-jin-zheng-zhi-zhe-xue/` |
 | 12 | 列奥·施特劳斯《政治哲学史》 | 已蒸馏 9 张 | `books/p012-zheng-zhi-zhe-xue-shi/` |
-| 13 | 列奥·施特劳斯《自然权利与历史》 | 待蒸馏 | `books/p013-zi-ran-quan-li-yu-li-shi/` |
-| 14 | 卡尔·冯·克劳塞维茨《战争论》 | 待蒸馏 | `books/p014-zhan-zheng-lun/` |
-| 15 | 卡尔·施密特《政治的概念》 | 待蒸馏 | `books/p015-zheng-zhi-de-gai-nian/` |
+| 13 | 列奥·施特劳斯《自然权利与历史》 | 已蒸馏 10 张 | `books/p013-zi-ran-quan-li-yu-li-shi/` |
+| 14 | 卡尔·冯·克劳塞维茨《战争论》 | 已蒸馏 10 张 | `books/p014-zhan-zheng-lun/` |
+| 15 | 卡尔·施密特《政治的概念》 | 已蒸馏 11 张 | `books/p015-zheng-zhi-de-gai-nian/` |
 | 16 | 卡尔·马克思《共产党宣言》 | 待蒸馏 | `books/p016-gong-chan-dang-xuan-yan/` |
 | 17 | 埃德蒙·伯克《法国革命论》 | 待蒸馏 | `books/p017-fa-guo-ge-ming-lun/` |
 | 18 | 塞缪尔·亨廷顿《变化社会中的政治秩序》 | 待蒸馏 | `books/p018-bian-hua-she-hui-zhong-de/` |
