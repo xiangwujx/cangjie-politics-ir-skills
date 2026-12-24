@@ -30,9 +30,9 @@
 | 22 | 尼科洛·马基雅维利《君主论》 | 已蒸馏 10 张 | `books/p022-jun-zhu-lun/` |
 | 23 | 巴兹尔·利德尔·哈特《战略论：间接路线》 | 已蒸馏 8 张 | `books/p023-zhan-lve-lun-jian-jie-lu/` |
 | 24 | 弗朗西斯·福山《政治秩序与政治衰败》 | 已蒸馏 9 张 | `books/p024-zheng-zhi-zhi-xu-yu-zheng/` |
-| 25 | 弗朗西斯·福山《政治秩序的起源》 | 待蒸馏 | `books/p025-zheng-zhi-zhi-xu-de-qi-yuan/` |
-| 26 | 托马斯·莫尔《乌托邦》 | 待蒸馏 | `books/p026-wu-tuo-bang/` |
-| 27 | 托马斯·霍布斯《利维坦》 | 待蒸馏 | `books/p027-li-wei-tan/` |
+| 25 | 弗朗西斯·福山《政治秩序的起源》 | 已蒸馏 10 张 | `books/p025-zheng-zhi-zhi-xu-de-qi-yuan/` |
+| 26 | 托马斯·莫尔《乌托邦》 | 已蒸馏 9 张 | `books/p026-wu-tuo-bang/` |
+| 27 | 托马斯·霍布斯《利维坦》 | 已蒸馏 9 张 | `books/p027-li-wei-tan/` |
 | 28 | 本尼迪克特·安德森《想象的共同体》 | 待蒸馏 | `books/p028-xiang-xiang-de-gong-tong-ti/` |
 | 29 | 李普塞特《政治人》 | 待蒸馏 | `books/p029-zheng-zhi-ren/` |
 | 30 | 汉娜·阿伦特《人的境况》 | 待蒸馏 | `books/p030-ren-de-jing-kuang/` |
