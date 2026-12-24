@@ -48,11 +48,11 @@
 | 40 | 罗伯特·基欧汉《霸权之后》 | 已蒸馏 10 张 | `books/p040-ba-quan-zhi-hou/` |
 | 41 | 罗伯特·帕特南《使民主运转起来》 | 已蒸馏 9 张 | `books/p041-shi-min-zhu-yun-zhuan-qi-lai/` |
 | 42 | 罗伯特·诺齐克《无政府、国家与乌托邦》 | 已蒸馏 9 张 | `books/p042-wu-zheng-fu-guo-jia-yu-wu/` |
-| 43 | 罗伯特·达尔《民主及其批评者》 | 待蒸馏 | `books/p043-min-zhu-ji-qi-pi-ping-zhe/` |
-| 44 | 罗伯特·达尔《论民主》 | 待蒸馏 | `books/p044-lun-min-zhu/` |
-| 45 | 罗宾·汉森《Futarchy》 | 待蒸馏 | `books/p045-futarchy/` |
-| 46 | 罗宾·汉森《Futarchy基层适配版》 | 待蒸馏 | `books/p046-futarchy-ji-ceng-shi-pei-ban/` |
-| 47 | 罗宾·汉森《Futarchy机制推演版》 | 待蒸馏 | `books/p047-futarchy-ji-zhi-tui-yan-ban/` |
+| 43 | 罗伯特·达尔《民主及其批评者》 | 已蒸馏 10 张 | `books/p043-min-zhu-ji-qi-pi-ping-zhe/` |
+| 44 | 罗伯特·达尔《论民主》 | 已蒸馏 9 张 | `books/p044-lun-min-zhu/` |
+| 45 | 罗宾·汉森《Futarchy》 | 已蒸馏 9 张 | `books/p045-futarchy/` |
+| 46 | 罗宾·汉森《Futarchy基层适配版》 | 已蒸馏 10 张 | `books/p046-futarchy-ji-ceng-shi-pei-ban/` |
+| 47 | 罗宾·汉森《Futarchy机制推演版》 | 已蒸馏 10 张 | `books/p047-futarchy-ji-zhi-tui-yan-ban/` |
 | 48 | 肯尼思·华尔兹《国际政治理论》 | 待蒸馏 | `books/p048-guo-ji-zheng-zhi-li-lun/` |
 | 49 | 西达·斯考切波《国家与社会革命》 | 待蒸馏 | `books/p049-guo-jia-yu-she-hui-ge-ming/` |
 | 50 | 让-雅克·卢梭《社会契约论》 | 待蒸馏 | `books/p050-she-hui-qi-yue-lun/` |
