@@ -24,9 +24,9 @@
 | 16 | 卡尔·马克思《共产党宣言》 | 已蒸馏 11 张 | `books/p016-gong-chan-dang-xuan-yan/` |
 | 17 | 埃德蒙·伯克《法国革命论》 | 已蒸馏 10 张 | `books/p017-fa-guo-ge-ming-lun/` |
 | 18 | 塞缪尔·亨廷顿《变化社会中的政治秩序》 | 已蒸馏 11 张 | `books/p018-bian-hua-she-hui-zhong-de/` |
-| 19 | 塞缪尔·亨廷顿《文明的冲突》 | 待蒸馏 | `books/p019-wen-ming-de-chong-tu/` |
-| 20 | 威廉·冯·洪堡《论国家的作用》 | 待蒸馏 | `books/p020-lun-guo-jia-de-zuo-yong/` |
-| 21 | 孙武《孙子兵法》 | 待蒸馏 | `books/p021-sun-zi-bing-fa/` |
+| 19 | 塞缪尔·亨廷顿《文明的冲突》 | 已蒸馏 9 张 | `books/p019-wen-ming-de-chong-tu/` |
+| 20 | 威廉·冯·洪堡《论国家的作用》 | 已蒸馏 9 张 | `books/p020-lun-guo-jia-de-zuo-yong/` |
+| 21 | 孙武《孙子兵法》 | 已蒸馏 10 张 | `books/p021-sun-zi-bing-fa/` |
 | 22 | 尼科洛·马基雅维利《君主论》 | 待蒸馏 | `books/p022-jun-zhu-lun/` |
 | 23 | 巴兹尔·利德尔·哈特《战略论：间接路线》 | 待蒸馏 | `books/p023-zhan-lve-lun-jian-jie-lu/` |
 | 24 | 弗朗西斯·福山《政治秩序与政治衰败》 | 待蒸馏 | `books/p024-zheng-zhi-zhi-xu-yu-zheng/` |
