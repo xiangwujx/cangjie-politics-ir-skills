@@ -21,9 +21,9 @@
 | 13 | 列奥·施特劳斯《自然权利与历史》 | 已蒸馏 10 张 | `books/p013-zi-ran-quan-li-yu-li-shi/` |
 | 14 | 卡尔·冯·克劳塞维茨《战争论》 | 已蒸馏 10 张 | `books/p014-zhan-zheng-lun/` |
 | 15 | 卡尔·施密特《政治的概念》 | 已蒸馏 11 张 | `books/p015-zheng-zhi-de-gai-nian/` |
-| 16 | 卡尔·马克思《共产党宣言》 | 待蒸馏 | `books/p016-gong-chan-dang-xuan-yan/` |
-| 17 | 埃德蒙·伯克《法国革命论》 | 待蒸馏 | `books/p017-fa-guo-ge-ming-lun/` |
-| 18 | 塞缪尔·亨廷顿《变化社会中的政治秩序》 | 待蒸馏 | `books/p018-bian-hua-she-hui-zhong-de/` |
+| 16 | 卡尔·马克思《共产党宣言》 | 已蒸馏 11 张 | `books/p016-gong-chan-dang-xuan-yan/` |
+| 17 | 埃德蒙·伯克《法国革命论》 | 已蒸馏 10 张 | `books/p017-fa-guo-ge-ming-lun/` |
+| 18 | 塞缪尔·亨廷顿《变化社会中的政治秩序》 | 已蒸馏 11 张 | `books/p018-bian-hua-she-hui-zhong-de/` |
 | 19 | 塞缪尔·亨廷顿《文明的冲突》 | 待蒸馏 | `books/p019-wen-ming-de-chong-tu/` |
 | 20 | 威廉·冯·洪堡《论国家的作用》 | 待蒸馏 | `books/p020-lun-guo-jia-de-zuo-yong/` |
 | 21 | 孙武《孙子兵法》 | 待蒸馏 | `books/p021-sun-zi-bing-fa/` |
