@@ -39,9 +39,9 @@
 | 31 | 汉娜·阿伦特《极权主义起源》 | 待蒸馏 | `books/p031-ji-quan-zhu-yi-qi-yuan/` |
 | 32 | 汉密尔顿等《联邦党人文集》 | 已蒸馏 10 张 | `books/p032-lian-bang-dang-ren-wen-ji/` |
 | 33 | 汉斯·摩根索《国家间政治》 | 已蒸馏 10 张 | `books/p033-guo-jia-jian-zheng-zhi/` |
-| 34 | 爱德华·霍列特·卡尔《二十年危机》 | 待蒸馏 | `books/p034-er-shi-nian-wei-ji/` |
-| 35 | 福泽谕吉《文明论概略》 | 待蒸馏 | `books/p035-wen-ming-lun-gai-lve/` |
-| 36 | 约翰·斯图亚特·穆勒《论自由》 | 待蒸馏 | `books/p036-lun-zi-you/` |
+| 34 | 爱德华·霍列特·卡尔《二十年危机》 | 已蒸馏 11 张 | `books/p034-er-shi-nian-wei-ji/` |
+| 35 | 福泽谕吉《文明论概略》 | 已蒸馏 10 张 | `books/p035-wen-ming-lun-gai-lve/` |
+| 36 | 约翰·斯图亚特·穆勒《论自由》 | 已蒸馏 10 张 | `books/p036-lun-zi-you/` |
 | 37 | 约翰·洛克《政府论》 | 待蒸馏 | `books/p037-zheng-fu-lun/` |
 | 38 | 约翰·米尔斯海默《大国政治的悲剧》 | 待蒸馏 | `books/p038-da-guo-zheng-zhi-de-bei-ju/` |
 | 39 | 约翰·罗尔斯《正义论》 | 待蒸馏 | `books/p039-zheng-yi-lun/` |
