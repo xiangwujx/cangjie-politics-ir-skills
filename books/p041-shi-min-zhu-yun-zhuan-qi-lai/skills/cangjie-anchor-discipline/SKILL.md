@@ -5,7 +5,7 @@ description: |
 source_book: 罗伯特·帕特南《使民主运转起来》
 source_chapter: 版本与锚点
 tags: [putnam, citation, honesty, cangjie]
-related_skills: [cangjie-civicness-index, cangjie-path-dependence]
+related_skills: [cangjie-path-dependence]
 ---
 
 # 没纸本，就锚到章、不杜撰金句
@@ -51,7 +51,6 @@ related_skills: [cangjie-civicness-index, cangjie-path-dependence]
 
 ## 相关 Skills
 
-- `cangjie-civicness-index`
 - `cangjie-path-dependence`
 
 ## 审计信息
