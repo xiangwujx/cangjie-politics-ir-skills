@@ -5,7 +5,7 @@ description: |
 source_book: 罗伯特·帕特南《使民主运转起来》
 source_chapter: 第一章（导论：意大利区域实验）
 tags: [putnam, experiment, design, cangjie]
-related_skills: [cangjie-performance-measure, cangjie-path-dependence]
+related_skills: [cangjie-path-dependence]
 ---
 
 # 同一套制度，二十个地方，结果不一样
@@ -51,7 +51,6 @@ related_skills: [cangjie-performance-measure, cangjie-path-dependence]
 
 ## 相关 Skills
 
-- `cangjie-performance-measure`
 - `cangjie-path-dependence`
 
 ## 审计信息
