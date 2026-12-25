@@ -1,7 +1,7 @@
 # 罗伯特·帕特南《使民主运转起来》 · Skill 索引
 
 - 源稿：`罗伯特·帕特南《使民主运转起来》.md`
-- 卡片数：8
+- 卡片数：7
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
@@ -11,5 +11,4 @@
 | 4 | `cangjie-horizontal-networks` | 横向网络与纵向网络 | 平着连的互信，竖着连的依附。 |
 | 5 | `cangjie-path-dependence` | 南北之差，是几百年前埋下的 | 今天是昨天的结果，昨天是前天的结果。 |
 | 6 | `cangjie-changing-rules` | 改规则能改行为，但很慢 | 制度不是万能，也不全无用。 |
-| 7 | `cangjie-civicness-index` | 把「公民性」做成指数 | 把气质变成可比较的数，才谈得上比较。 |
-| 8 | `cangjie-anchor-discipline` | 没纸本，就锚到章、不杜撰金句 | 页码没核，就别写页码。 |
+| 7 | `cangjie-anchor-discipline` | 没纸本，就锚到章、不杜撰金句 | 页码没核，就别写页码。 |
