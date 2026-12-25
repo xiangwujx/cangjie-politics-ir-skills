@@ -5,7 +5,7 @@ description: |
 source_book: 罗伯特·帕特南《使民主运转起来》
 source_chapter: 第四章（公民共同体）
 tags: [putnam, civic, community, cangjie]
-related_skills: [cangjie-social-capital, cangjie-performance-measure]
+related_skills: [cangjie-social-capital]
 ---
 
 # 公民共同体：这些地方不一样
@@ -52,7 +52,6 @@ related_skills: [cangjie-social-capital, cangjie-performance-measure]
 ## 相关 Skills
 
 - `cangjie-social-capital`
-- `cangjie-performance-measure`
 
 ## 审计信息
 
